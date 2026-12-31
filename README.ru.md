@@ -1,3 +1,5 @@
+> **Paddock переехал в [OpenComma](https://github.com/vakovalskii/opencomma).** Всё, что здесь сделано, живёт там: веб-кокпит, изолированные харнессы Codex, egress-прокси и 2FA, а сверху проактивный агент, онтология пользователя, слой интеграции ACP и gVisor. Этот репозиторий в архиве, только для чтения.
+
 [English](README.md) · **Русский** · [中文](README.zh.md)
 
 # Paddock

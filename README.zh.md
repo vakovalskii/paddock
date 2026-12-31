@@ -1,3 +1,5 @@
+> **Paddock 已迁移到 [OpenComma](https://github.com/vakovalskii/opencomma)。** 这里的所有成果都在那里延续：Web 控制台、隔离的 Codex harness、egress 代理和双因素认证，并新增了主动式智能体、用户本体、ACP 集成层和 gVisor。本仓库已归档，只读。
+
 [English](README.md) · [Русский](README.ru.md) · **中文**
 
 # Paddock
